@@ -72,10 +72,15 @@ void pesquisar() {
 
     String pesquisa = Input.scanString("Digite parte do título: ");
     int i = 1;
+    boolean encontrou = false;
     for (Livro livro : acervo) {
         if (livro.getTitulo().toLowerCase().contains(pesquisa.toLowerCase())) {
             IO.println(i++ + " - " + livro);
+            encontrou = true;
         }
     }
+
+    if (encontrou)
+        IO.println("Não foi possível encontar o livro com essa pesquisa");
 
 }
