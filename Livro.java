@@ -54,9 +54,4 @@ public class Livro {
             + " | Ano: " + this.anoPublicacao
             + " | N. Pag: " + this.numeroPaginas;
     }
-
-
-    
-
-    
 }
